@@ -1,0 +1,1559 @@
+{
+  "repo": "1798547983tt/NEW-Dragon-Raja",
+  "base_path": "statusbar",
+  "defaults": {
+    "万博倩": "avatars/defaults/D01.webp",
+    "上杉绘梨衣": "avatars/defaults/D02.webp",
+    "上杉越": "avatars/defaults/D03.webp",
+    "乔薇尼": "avatars/defaults/D04.webp",
+    "伊丽莎白": "avatars/defaults/D05.webp",
+    "古德里安": "avatars/defaults/D06.webp",
+    "叶胜": "avatars/defaults/D07.webp",
+    "塞尔玛": "avatars/defaults/D08.webp",
+    "夏弥": "avatars/defaults/D09.webp",
+    "奇兰": "avatars/defaults/D10.webp",
+    "守夜人": "avatars/defaults/D11.webp",
+    "富山雅史": "avatars/defaults/D12.webp",
+    "帕西": "avatars/defaults/D13.webp",
+    "康斯坦丁": "avatars/defaults/D14.webp",
+    "恺撒": "avatars/defaults/D15.webp",
+    "施耐德": "avatars/defaults/D16.webp",
+    "昂热": "avatars/defaults/D17.webp",
+    "曼斯": "avatars/defaults/D18.webp",
+    "曼施坦因": "avatars/defaults/D19.webp",
+    "柳淼淼": "avatars/defaults/D20.webp",
+    "楚天骄": "avatars/defaults/D21.webp",
+    "楚子航": "avatars/defaults/D22.webp",
+    "樱井七海": "avatars/defaults/D23.webp",
+    "樱井小暮": "avatars/defaults/D24.webp",
+    "源稚女": "avatars/defaults/D25.webp",
+    "源稚生": "avatars/defaults/D26.webp",
+    "矢吹樱": "avatars/defaults/D27.webp",
+    "耶梦加得": "avatars/defaults/D28.webp",
+    "芬格尔": "avatars/defaults/D29.webp",
+    "芬里厄": "avatars/defaults/D30.webp",
+    "苏恩曦": "avatars/defaults/D31.webp",
+    "苏晓樯": "avatars/defaults/D32.webp",
+    "苏茜": "avatars/defaults/D33.webp",
+    "诺玛": "avatars/defaults/D34.webp",
+    "诺玛EVA": "avatars/defaults/D35.webp",
+    "诺诺": "avatars/defaults/D36.webp",
+    "诺顿": "avatars/defaults/D37.webp",
+    "赫尔佐格": "avatars/defaults/D38.webp",
+    "路明非": "avatars/defaults/D39.webp",
+    "路鸣泽": "avatars/defaults/D40.webp",
+    "辉夜姬": "avatars/defaults/D41.webp",
+    "酒德亚纪": "avatars/defaults/D42.webp",
+    "酒德麻衣": "avatars/defaults/D43.webp",
+    "陈雯雯": "avatars/defaults/D44.webp",
+    "零": "avatars/defaults/D45.webp",
+    "雷蒙德": "avatars/defaults/D46.webp",
+    "风间琉璃": "avatars/defaults/D47.webp",
+    "高幂": "avatars/defaults/D48.webp",
+    "凯莎": "avatars/defaults/D49.webp",
+    "楚紫涵": "avatars/defaults/D50.webp",
+    "路明妃": "avatars/defaults/D51.webp",
+    "路茗子": "avatars/defaults/D52.webp"
+  },
+  "wallpapers": [
+    {
+      "id": "WP-01",
+      "label": "绘梨衣 · 汐月神枢",
+      "path": "wallpapers/WP-01.webp"
+    },
+    {
+      "id": "WP-02",
+      "label": "绘梨衣 · 汐光绯梦",
+      "path": "wallpapers/WP-02.webp"
+    },
+    {
+      "id": "WP-03",
+      "label": "绘梨衣 · 月读命",
+      "path": "wallpapers/WP-03.webp"
+    },
+    {
+      "id": "WP-04",
+      "label": "绘梨衣 · 红白巫女",
+      "path": "wallpapers/WP-04.webp"
+    },
+    {
+      "id": "WP-05",
+      "label": "夏弥 · 仕兰蝶语",
+      "path": "wallpapers/WP-05.webp"
+    },
+    {
+      "id": "WP-06",
+      "label": "夏弥 · 溯梦童心",
+      "path": "wallpapers/WP-06.webp"
+    },
+    {
+      "id": "WP-07",
+      "label": "诺诺 · 哥特彩窗",
+      "path": "wallpapers/WP-07.webp"
+    },
+    {
+      "id": "WP-08",
+      "label": "诺诺 · 暮夜鸢尾",
+      "path": "wallpapers/WP-08.webp"
+    },
+    {
+      "id": "WP-09",
+      "label": "樱井小暮 · 彼岸红莲",
+      "path": "wallpapers/WP-09.webp"
+    },
+    {
+      "id": "WP-10",
+      "label": "酒德麻衣 · 龙刃绯焰",
+      "path": "wallpapers/WP-10.webp"
+    },
+    {
+      "id": "WP-11",
+      "label": "苏恩曦 · 风雨潮夜",
+      "path": "wallpapers/WP-11.webp"
+    },
+    {
+      "id": "WP-12",
+      "label": "苏茜 · 剑御凌空",
+      "path": "wallpapers/WP-12.webp"
+    },
+    {
+      "id": "WP-13",
+      "label": "皇女零 · 圣夜颂歌",
+      "path": "wallpapers/WP-13.webp"
+    },
+    {
+      "id": "WP-14",
+      "label": "乔薇尼 · 命理变奏",
+      "path": "wallpapers/WP-14.webp"
+    },
+    {
+      "id": "WP-15",
+      "label": "辉夜姬 · 折扇神乐",
+      "path": "wallpapers/WP-15.webp"
+    }
+  ],
+  "characters": [
+    {
+      "character": "路明非",
+      "skins": [
+        {
+          "id": "LZ-001",
+          "skin": "僭命者",
+          "default": true,
+          "avatar": "avatars/skins/LZ-001.webp",
+          "standee": "standees/LZ-001.webp"
+        },
+        {
+          "id": "LZ-002",
+          "skin": "GGWP",
+          "default": false,
+          "avatar": "avatars/skins/LZ-002.webp",
+          "standee": "standees/LZ-002.webp"
+        },
+        {
+          "id": "LZ-003",
+          "skin": "命定溯还",
+          "default": false,
+          "avatar": "avatars/skins/LZ-003.webp",
+          "standee": "standees/LZ-003.webp"
+        },
+        {
+          "id": "LZ-004",
+          "skin": "星月同行",
+          "default": false,
+          "avatar": "avatars/skins/LZ-004.webp",
+          "standee": "standees/LZ-004.webp"
+        },
+        {
+          "id": "LZ-005",
+          "skin": "星路骑巡",
+          "default": false,
+          "avatar": "avatars/skins/LZ-005.webp",
+          "standee": "standees/LZ-005.webp"
+        },
+        {
+          "id": "LZ-006",
+          "skin": "星轨裁决",
+          "default": false,
+          "avatar": "avatars/skins/LZ-006.webp",
+          "standee": "standees/LZ-006.webp"
+        },
+        {
+          "id": "LZ-007",
+          "skin": "月芒星落",
+          "default": false,
+          "avatar": "avatars/skins/LZ-007.webp",
+          "standee": "standees/LZ-007.webp"
+        },
+        {
+          "id": "LZ-008",
+          "skin": "槎客渡星",
+          "default": false,
+          "avatar": "avatars/skins/LZ-008.webp",
+          "standee": "standees/LZ-008.webp"
+        },
+        {
+          "id": "LZ-009",
+          "skin": "狂欢夜之舞",
+          "default": false,
+          "avatar": "avatars/skins/LZ-009.webp",
+          "standee": "standees/LZ-009.webp"
+        },
+        {
+          "id": "LZ-010",
+          "skin": "登格鲁之星",
+          "default": false,
+          "avatar": "avatars/skins/LZ-010.webp",
+          "standee": "standees/LZ-010.webp"
+        },
+        {
+          "id": "LZ-011",
+          "skin": "血冕残章",
+          "default": false,
+          "avatar": "avatars/skins/LZ-011.webp",
+          "standee": "standees/LZ-011.webp"
+        },
+        {
+          "id": "LZ-012",
+          "skin": "逆命之握",
+          "default": false,
+          "avatar": "avatars/skins/LZ-012.webp",
+          "standee": "standees/LZ-012.webp"
+        },
+        {
+          "id": "LZ-013",
+          "skin": "闲暇假日",
+          "default": false,
+          "avatar": "avatars/skins/LZ-013.webp",
+          "standee": "standees/LZ-013.webp"
+        }
+      ]
+    },
+    {
+      "character": "楚子航",
+      "skins": [
+        {
+          "id": "LZ-014",
+          "skin": "永燃的瞳术师",
+          "default": true,
+          "avatar": "avatars/skins/LZ-014.webp",
+          "standee": "standees/LZ-014.webp"
+        },
+        {
+          "id": "LZ-015",
+          "skin": "沧浪行",
+          "default": false,
+          "avatar": "avatars/skins/LZ-015.webp",
+          "standee": "standees/LZ-015.webp"
+        },
+        {
+          "id": "LZ-016",
+          "skin": "炎魔刀舞",
+          "default": false,
+          "avatar": "avatars/skins/LZ-016.webp",
+          "standee": "standees/LZ-016.webp"
+        },
+        {
+          "id": "LZ-017",
+          "skin": "胧月风华",
+          "default": false,
+          "avatar": "avatars/skins/LZ-017.webp",
+          "standee": "standees/LZ-017.webp"
+        },
+        {
+          "id": "LZ-018",
+          "skin": "霁春宵",
+          "default": false,
+          "avatar": "avatars/skins/LZ-018.webp",
+          "standee": "standees/LZ-018.webp"
+        },
+        {
+          "id": "LZ-019",
+          "skin": "静默硝烟",
+          "default": false,
+          "avatar": "avatars/skins/LZ-019.webp",
+          "standee": "standees/LZ-019.webp"
+        }
+      ]
+    },
+    {
+      "character": "恺撒",
+      "skins": [
+        {
+          "id": "LZ-020",
+          "skin": "加图索之狮",
+          "default": true,
+          "avatar": "avatars/skins/LZ-020.webp",
+          "standee": "standees/LZ-020.webp"
+        },
+        {
+          "id": "LZ-021",
+          "skin": "千军领袖",
+          "default": false,
+          "avatar": "avatars/skins/LZ-021.webp",
+          "standee": "standees/LZ-021.webp"
+        },
+        {
+          "id": "LZ-022",
+          "skin": "天下归心",
+          "default": false,
+          "avatar": "avatars/skins/LZ-022.webp",
+          "standee": "standees/LZ-022.webp"
+        },
+        {
+          "id": "LZ-023",
+          "skin": "暮色十四行诗",
+          "default": false,
+          "avatar": "avatars/skins/LZ-023.webp",
+          "standee": "standees/LZ-023.webp"
+        },
+        {
+          "id": "LZ-024",
+          "skin": "潮汐之上",
+          "default": false,
+          "avatar": "avatars/skins/LZ-024.webp",
+          "standee": "standees/LZ-024.webp"
+        },
+        {
+          "id": "LZ-025",
+          "skin": "破灭幽影",
+          "default": false,
+          "avatar": "avatars/skins/LZ-025.webp",
+          "standee": "standees/LZ-025.webp"
+        }
+      ]
+    },
+    {
+      "character": "诺诺",
+      "skins": [
+        {
+          "id": "LZ-026",
+          "skin": "因果之槛",
+          "default": true,
+          "avatar": "avatars/skins/LZ-026.webp",
+          "standee": "standees/LZ-026.webp"
+        },
+        {
+          "id": "LZ-027",
+          "skin": "光幕之间",
+          "default": false,
+          "avatar": "avatars/skins/LZ-027.webp",
+          "standee": "standees/LZ-027.webp"
+        },
+        {
+          "id": "LZ-028",
+          "skin": "平安颂歌",
+          "default": false,
+          "avatar": "avatars/skins/LZ-028.webp",
+          "standee": "standees/LZ-028.webp"
+        },
+        {
+          "id": "LZ-029",
+          "skin": "急速狂飙",
+          "default": false,
+          "avatar": "avatars/skins/LZ-029.webp",
+          "standee": "standees/LZ-029.webp"
+        },
+        {
+          "id": "LZ-030",
+          "skin": "悦动祭典",
+          "default": false,
+          "avatar": "avatars/skins/LZ-030.webp",
+          "standee": "standees/LZ-030.webp"
+        },
+        {
+          "id": "LZ-031",
+          "skin": "暮夜鸢尾",
+          "default": false,
+          "avatar": "avatars/skins/LZ-031.webp",
+          "standee": "standees/LZ-031.webp"
+        },
+        {
+          "id": "LZ-032",
+          "skin": "林萦静沐",
+          "default": false,
+          "avatar": "avatars/skins/LZ-032.webp",
+          "standee": "standees/LZ-032.webp"
+        },
+        {
+          "id": "LZ-033",
+          "skin": "桥都漫颂",
+          "default": false,
+          "avatar": "avatars/skins/LZ-033.webp",
+          "standee": "standees/LZ-033.webp"
+        },
+        {
+          "id": "LZ-034",
+          "skin": "红饴点岁",
+          "default": false,
+          "avatar": "avatars/skins/LZ-034.webp",
+          "standee": "standees/LZ-034.webp"
+        },
+        {
+          "id": "LZ-035",
+          "skin": "跑车与小巫女",
+          "default": false,
+          "avatar": "avatars/skins/LZ-035.webp",
+          "standee": "standees/LZ-035.webp"
+        },
+        {
+          "id": "LZ-036",
+          "skin": "逆位魔术师",
+          "default": false,
+          "avatar": "avatars/skins/LZ-036.webp",
+          "standee": "standees/LZ-036.webp"
+        }
+      ]
+    },
+    {
+      "character": "上杉绘梨衣",
+      "skins": [
+        {
+          "id": "LZ-037",
+          "skin": "天命神裁",
+          "default": true,
+          "avatar": "avatars/skins/LZ-037.webp",
+          "standee": "standees/LZ-037.webp"
+        },
+        {
+          "id": "LZ-038",
+          "skin": "星夜未眠",
+          "default": false,
+          "avatar": "avatars/skins/LZ-038.webp",
+          "standee": "standees/LZ-038.webp"
+        },
+        {
+          "id": "LZ-039",
+          "skin": "星月魔女",
+          "default": false,
+          "avatar": "avatars/skins/LZ-039.webp",
+          "standee": "standees/LZ-039.webp"
+        },
+        {
+          "id": "LZ-040",
+          "skin": "月梦绘旅",
+          "default": false,
+          "avatar": "avatars/skins/LZ-040.webp",
+          "standee": "standees/LZ-040.webp"
+        },
+        {
+          "id": "LZ-041",
+          "skin": "朝露晴空",
+          "default": false,
+          "avatar": "avatars/skins/LZ-041.webp",
+          "standee": "standees/LZ-041.webp"
+        },
+        {
+          "id": "LZ-042",
+          "skin": "极道公主",
+          "default": false,
+          "avatar": "avatars/skins/LZ-042.webp",
+          "standee": "standees/LZ-042.webp"
+        },
+        {
+          "id": "LZ-043",
+          "skin": "汐光绯梦",
+          "default": false,
+          "avatar": "avatars/skins/LZ-043.webp",
+          "standee": "standees/LZ-043.webp"
+        },
+        {
+          "id": "LZ-044",
+          "skin": "汐月神枢",
+          "default": false,
+          "avatar": "avatars/skins/LZ-044.webp",
+          "standee": "standees/LZ-044.webp"
+        },
+        {
+          "id": "LZ-045",
+          "skin": "浮声未歇",
+          "default": false,
+          "avatar": "avatars/skins/LZ-045.webp",
+          "standee": "standees/LZ-045.webp"
+        },
+        {
+          "id": "LZ-046",
+          "skin": "稚心贺岁",
+          "default": false,
+          "avatar": "avatars/skins/LZ-046.webp",
+          "standee": "standees/LZ-046.webp"
+        },
+        {
+          "id": "LZ-047",
+          "skin": "绛河垂月",
+          "default": false,
+          "avatar": "avatars/skins/LZ-047.webp",
+          "standee": "standees/LZ-047.webp"
+        }
+      ]
+    },
+    {
+      "character": "夏弥",
+      "skins": [
+        {
+          "id": "LZ-048",
+          "skin": "风暴诗篇",
+          "default": true,
+          "avatar": "avatars/skins/LZ-048.webp",
+          "standee": "standees/LZ-048.webp"
+        },
+        {
+          "id": "LZ-049",
+          "skin": "中庭之蛇",
+          "default": false,
+          "avatar": "avatars/skins/LZ-049.webp",
+          "standee": "standees/LZ-049.webp"
+        },
+        {
+          "id": "LZ-050",
+          "skin": "仕兰蝶语",
+          "default": false,
+          "avatar": "avatars/skins/LZ-050.webp",
+          "standee": "standees/LZ-050.webp"
+        },
+        {
+          "id": "LZ-051",
+          "skin": "晨风哨响",
+          "default": false,
+          "avatar": "avatars/skins/LZ-051.webp",
+          "standee": "standees/LZ-051.webp"
+        },
+        {
+          "id": "LZ-052",
+          "skin": "溯梦童心",
+          "default": false,
+          "avatar": "avatars/skins/LZ-052.webp",
+          "standee": "standees/LZ-052.webp"
+        },
+        {
+          "id": "LZ-053",
+          "skin": "灯火明",
+          "default": false,
+          "avatar": "avatars/skins/LZ-053.webp",
+          "standee": "standees/LZ-053.webp"
+        },
+        {
+          "id": "LZ-054",
+          "skin": "醉花阴",
+          "default": false,
+          "avatar": "avatars/skins/LZ-054.webp",
+          "standee": "standees/LZ-054.webp"
+        }
+      ]
+    },
+    {
+      "character": "耶梦加得",
+      "skins": [
+        {
+          "id": "LZ-055",
+          "skin": "山岳天衣",
+          "default": true,
+          "avatar": "avatars/skins/LZ-055.webp",
+          "standee": "standees/LZ-055.webp"
+        },
+        {
+          "id": "LZ-056",
+          "skin": "寻念千山",
+          "default": false,
+          "avatar": "avatars/skins/LZ-056.webp",
+          "standee": "standees/LZ-056.webp"
+        },
+        {
+          "id": "LZ-057",
+          "skin": "尘海之憩",
+          "default": false,
+          "avatar": "avatars/skins/LZ-057.webp",
+          "standee": "standees/LZ-057.webp"
+        },
+        {
+          "id": "LZ-058",
+          "skin": "山峦吟梦",
+          "default": false,
+          "avatar": "avatars/skins/LZ-058.webp",
+          "standee": "standees/LZ-058.webp"
+        }
+      ]
+    },
+    {
+      "character": "零",
+      "skins": [
+        {
+          "id": "LZ-059",
+          "skin": "极地鲸歌",
+          "default": true,
+          "avatar": "avatars/skins/LZ-059.webp",
+          "standee": "standees/LZ-059.webp"
+        },
+        {
+          "id": "LZ-060",
+          "skin": "圣夜颂歌",
+          "default": false,
+          "avatar": "avatars/skins/LZ-060.webp",
+          "standee": "standees/LZ-060.webp"
+        },
+        {
+          "id": "LZ-061",
+          "skin": "奇梦悠游",
+          "default": false,
+          "avatar": "avatars/skins/LZ-061.webp",
+          "standee": "standees/LZ-061.webp"
+        },
+        {
+          "id": "LZ-062",
+          "skin": "极夜绮梦",
+          "default": false,
+          "avatar": "avatars/skins/LZ-062.webp",
+          "standee": "standees/LZ-062.webp"
+        },
+        {
+          "id": "LZ-063",
+          "skin": "永夜终舞",
+          "default": false,
+          "avatar": "avatars/skins/LZ-063.webp",
+          "standee": "standees/LZ-063.webp"
+        },
+        {
+          "id": "LZ-064",
+          "skin": "沉思之歌",
+          "default": false,
+          "avatar": "avatars/skins/LZ-064.webp",
+          "standee": "standees/LZ-064.webp"
+        },
+        {
+          "id": "LZ-065",
+          "skin": "赛场巡疆",
+          "default": false,
+          "avatar": "avatars/skins/LZ-065.webp",
+          "standee": "standees/LZ-065.webp"
+        },
+        {
+          "id": "LZ-066",
+          "skin": "雪浪浮光",
+          "default": false,
+          "avatar": "avatars/skins/LZ-066.webp",
+          "standee": "standees/LZ-066.webp"
+        },
+        {
+          "id": "LZ-067",
+          "skin": "霜风挽歌",
+          "default": false,
+          "avatar": "avatars/skins/LZ-067.webp",
+          "standee": "standees/LZ-067.webp"
+        }
+      ]
+    },
+    {
+      "character": "苏恩曦",
+      "skins": [
+        {
+          "id": "LZ-068",
+          "skin": "墨弈星衡",
+          "default": true,
+          "avatar": "avatars/skins/LZ-068.webp",
+          "standee": "standees/LZ-068.webp"
+        },
+        {
+          "id": "LZ-069",
+          "skin": "披萨薯片猫",
+          "default": false,
+          "avatar": "avatars/skins/LZ-069.webp",
+          "standee": "standees/LZ-069.webp"
+        },
+        {
+          "id": "LZ-070",
+          "skin": "爱情导演",
+          "default": false,
+          "avatar": "avatars/skins/LZ-070.webp",
+          "standee": "standees/LZ-070.webp"
+        },
+        {
+          "id": "LZ-071",
+          "skin": "薯片霸权",
+          "default": false,
+          "avatar": "avatars/skins/LZ-071.webp",
+          "standee": "standees/LZ-071.webp"
+        },
+        {
+          "id": "LZ-072",
+          "skin": "酩酊秋日",
+          "default": false,
+          "avatar": "avatars/skins/LZ-072.webp",
+          "standee": "standees/LZ-072.webp"
+        },
+        {
+          "id": "LZ-073",
+          "skin": "金权天弈",
+          "default": false,
+          "avatar": "avatars/skins/LZ-073.webp",
+          "standee": "standees/LZ-073.webp"
+        },
+        {
+          "id": "LZ-074",
+          "skin": "风雨潮之夜",
+          "default": false,
+          "avatar": "avatars/skins/LZ-074.webp",
+          "standee": "standees/LZ-074.webp"
+        }
+      ]
+    },
+    {
+      "character": "酒德麻衣",
+      "skins": [
+        {
+          "id": "LZ-075",
+          "skin": "灼秋之刃",
+          "default": true,
+          "avatar": "avatars/skins/LZ-075.webp",
+          "standee": "standees/LZ-075.webp"
+        },
+        {
+          "id": "LZ-076",
+          "skin": "夜宴华冕",
+          "default": false,
+          "avatar": "avatars/skins/LZ-076.webp",
+          "standee": "standees/LZ-076.webp"
+        },
+        {
+          "id": "LZ-077",
+          "skin": "夜雨幻梦",
+          "default": false,
+          "avatar": "avatars/skins/LZ-077.webp",
+          "standee": "standees/LZ-077.webp"
+        },
+        {
+          "id": "LZ-078",
+          "skin": "影妆暗蚀",
+          "default": false,
+          "avatar": "avatars/skins/LZ-078.webp",
+          "standee": "standees/LZ-078.webp"
+        },
+        {
+          "id": "LZ-079",
+          "skin": "晴礁鹭影",
+          "default": false,
+          "avatar": "avatars/skins/LZ-079.webp",
+          "standee": "standees/LZ-079.webp"
+        },
+        {
+          "id": "LZ-080",
+          "skin": "陇夜刀鸣",
+          "default": false,
+          "avatar": "avatars/skins/LZ-080.webp",
+          "standee": "standees/LZ-080.webp"
+        },
+        {
+          "id": "LZ-081",
+          "skin": "龙骸狂刃",
+          "default": false,
+          "avatar": "avatars/skins/LZ-081.webp",
+          "standee": "standees/LZ-081.webp"
+        }
+      ]
+    },
+    {
+      "character": "酒德亚纪",
+      "skins": [
+        {
+          "id": "LZ-082",
+          "skin": "暖风煦日",
+          "default": true,
+          "avatar": "avatars/skins/LZ-082.webp",
+          "standee": "standees/LZ-082.webp"
+        },
+        {
+          "id": "LZ-083",
+          "skin": "标准立绘",
+          "default": false,
+          "avatar": "avatars/skins/LZ-083.webp",
+          "standee": "standees/LZ-083.webp"
+        }
+      ]
+    },
+    {
+      "character": "苏茜",
+      "skins": [
+        {
+          "id": "LZ-084",
+          "skin": "裁律影舞",
+          "default": true,
+          "avatar": "avatars/skins/LZ-084.webp",
+          "standee": "standees/LZ-084.webp"
+        },
+        {
+          "id": "LZ-085",
+          "skin": "凛锋",
+          "default": false,
+          "avatar": "avatars/skins/LZ-085.webp",
+          "standee": "standees/LZ-085.webp"
+        },
+        {
+          "id": "LZ-086",
+          "skin": "暗夜蔷薇",
+          "default": false,
+          "avatar": "avatars/skins/LZ-086.webp",
+          "standee": "standees/LZ-086.webp"
+        },
+        {
+          "id": "LZ-087",
+          "skin": "青鸢逐风",
+          "default": false,
+          "avatar": "avatars/skins/LZ-087.webp",
+          "standee": "standees/LZ-087.webp"
+        }
+      ]
+    },
+    {
+      "character": "矢吹樱",
+      "skins": [
+        {
+          "id": "LZ-088",
+          "skin": "风起樱舞时",
+          "default": true,
+          "avatar": "avatars/skins/LZ-088.webp",
+          "standee": "standees/LZ-088.webp"
+        },
+        {
+          "id": "LZ-089",
+          "skin": "暗羽夜狩",
+          "default": false,
+          "avatar": "avatars/skins/LZ-089.webp",
+          "standee": "standees/LZ-089.webp"
+        },
+        {
+          "id": "LZ-090",
+          "skin": "标准立绘",
+          "default": false,
+          "avatar": "avatars/skins/LZ-090.webp",
+          "standee": "standees/LZ-090.webp"
+        },
+        {
+          "id": "LZ-091",
+          "skin": "百貌千颜",
+          "default": false,
+          "avatar": "avatars/skins/LZ-091.webp",
+          "standee": "standees/LZ-091.webp"
+        }
+      ]
+    },
+    {
+      "character": "樱井小暮",
+      "skins": [
+        {
+          "id": "LZ-092",
+          "skin": "彼岸红莲",
+          "default": true,
+          "avatar": "avatars/skins/LZ-092.webp",
+          "standee": "standees/LZ-092.webp"
+        },
+        {
+          "id": "LZ-093",
+          "skin": "奢艳瑰情",
+          "default": false,
+          "avatar": "avatars/skins/LZ-093.webp",
+          "standee": "standees/LZ-093.webp"
+        },
+        {
+          "id": "LZ-094",
+          "skin": "春樱浮梦",
+          "default": false,
+          "avatar": "avatars/skins/LZ-094.webp",
+          "standee": "standees/LZ-094.webp"
+        },
+        {
+          "id": "LZ-095",
+          "skin": "暮尽红莲",
+          "default": false,
+          "avatar": "avatars/skins/LZ-095.webp",
+          "standee": "standees/LZ-095.webp"
+        }
+      ]
+    },
+    {
+      "character": "樱井七海",
+      "skins": [
+        {
+          "id": "LZ-096",
+          "skin": "千鹤守",
+          "default": true,
+          "avatar": "avatars/skins/LZ-096.webp",
+          "standee": "standees/LZ-096.webp"
+        },
+        {
+          "id": "LZ-097",
+          "skin": "标准立绘",
+          "default": false,
+          "avatar": "avatars/skins/LZ-097.webp",
+          "standee": "standees/LZ-097.webp"
+        }
+      ]
+    },
+    {
+      "character": "乔薇尼",
+      "skins": [
+        {
+          "id": "LZ-098",
+          "skin": "命理变奏",
+          "default": true,
+          "avatar": "avatars/skins/LZ-098.webp",
+          "standee": "standees/LZ-098.webp"
+        },
+        {
+          "id": "LZ-099",
+          "skin": "衔尾之问",
+          "default": false,
+          "avatar": "avatars/skins/LZ-099.webp",
+          "standee": "standees/LZ-099.webp"
+        }
+      ]
+    },
+    {
+      "character": "诺玛",
+      "skins": [
+        {
+          "id": "LZ-100",
+          "skin": "极寒协议",
+          "default": true,
+          "avatar": "avatars/skins/LZ-100.webp",
+          "standee": "standees/LZ-100.webp"
+        },
+        {
+          "id": "LZ-101",
+          "skin": "虚数天使",
+          "default": false,
+          "avatar": "avatars/skins/LZ-101.webp",
+          "standee": "standees/LZ-101.webp"
+        },
+        {
+          "id": "LZ-102",
+          "skin": "重启的蒙娜丽莎",
+          "default": false,
+          "avatar": "avatars/skins/LZ-102.webp",
+          "standee": "standees/LZ-102.webp"
+        }
+      ]
+    },
+    {
+      "character": "诺玛EVA",
+      "skins": [
+        {
+          "id": "LZ-103",
+          "skin": "灵响迷域",
+          "default": true,
+          "avatar": "avatars/skins/LZ-103.webp",
+          "standee": "standees/LZ-103.webp"
+        },
+        {
+          "id": "LZ-104",
+          "skin": "春幕灯语",
+          "default": false,
+          "avatar": "avatars/skins/LZ-104.webp",
+          "standee": "standees/LZ-104.webp"
+        },
+        {
+          "id": "LZ-105",
+          "skin": "滢音絮语",
+          "default": false,
+          "avatar": "avatars/skins/LZ-105.webp",
+          "standee": "standees/LZ-105.webp"
+        },
+        {
+          "id": "LZ-106",
+          "skin": "绿野晨露",
+          "default": false,
+          "avatar": "avatars/skins/LZ-106.webp",
+          "standee": "standees/LZ-106.webp"
+        }
+      ]
+    },
+    {
+      "character": "辉夜姬",
+      "skins": [
+        {
+          "id": "LZ-107",
+          "skin": "默认图鉴",
+          "default": true,
+          "avatar": "avatars/skins/LZ-107.webp",
+          "standee": "standees/LZ-107.webp"
+        }
+      ]
+    },
+    {
+      "character": "源稚生",
+      "skins": [
+        {
+          "id": "LZ-108",
+          "skin": "鹤唳御祓",
+          "default": true,
+          "avatar": "avatars/skins/LZ-108.webp",
+          "standee": "standees/LZ-108.webp"
+        },
+        {
+          "id": "LZ-109",
+          "skin": "千魂夜狩",
+          "default": false,
+          "avatar": "avatars/skins/LZ-109.webp",
+          "standee": "standees/LZ-109.webp"
+        },
+        {
+          "id": "LZ-110",
+          "skin": "日升出曦",
+          "default": false,
+          "avatar": "avatars/skins/LZ-110.webp",
+          "standee": "standees/LZ-110.webp"
+        },
+        {
+          "id": "LZ-111",
+          "skin": "朱阁鬼切",
+          "default": false,
+          "avatar": "avatars/skins/LZ-111.webp",
+          "standee": "standees/LZ-111.webp"
+        },
+        {
+          "id": "LZ-112",
+          "skin": "樱龙显世",
+          "default": false,
+          "avatar": "avatars/skins/LZ-112.webp",
+          "standee": "standees/LZ-112.webp"
+        },
+        {
+          "id": "LZ-113",
+          "skin": "焰明共此时",
+          "default": false,
+          "avatar": "avatars/skins/LZ-113.webp",
+          "standee": "standees/LZ-113.webp"
+        }
+      ]
+    },
+    {
+      "character": "源稚女",
+      "skins": [
+        {
+          "id": "LZ-114",
+          "skin": "胧月魂舞",
+          "default": true,
+          "avatar": "avatars/skins/LZ-114.webp",
+          "standee": "standees/LZ-114.webp"
+        },
+        {
+          "id": "LZ-115",
+          "skin": "渺念幽乡",
+          "default": false,
+          "avatar": "avatars/skins/LZ-115.webp",
+          "standee": "standees/LZ-115.webp"
+        },
+        {
+          "id": "LZ-116",
+          "skin": "素盏鸣尊",
+          "default": false,
+          "avatar": "avatars/skins/LZ-116.webp",
+          "standee": "standees/LZ-116.webp"
+        },
+        {
+          "id": "LZ-117",
+          "skin": "鹤鉴出云",
+          "default": false,
+          "avatar": "avatars/skins/LZ-117.webp",
+          "standee": "standees/LZ-117.webp"
+        }
+      ]
+    },
+    {
+      "character": "风间琉璃",
+      "skins": [
+        {
+          "id": "LZ-118",
+          "skin": "极乐之舞",
+          "default": true,
+          "avatar": "avatars/skins/LZ-118.webp",
+          "standee": "standees/LZ-118.webp"
+        },
+        {
+          "id": "LZ-119",
+          "skin": "临溪花事晚",
+          "default": false,
+          "avatar": "avatars/skins/LZ-119.webp",
+          "standee": "standees/LZ-119.webp"
+        },
+        {
+          "id": "LZ-120",
+          "skin": "戏梦浮生",
+          "default": false,
+          "avatar": "avatars/skins/LZ-120.webp",
+          "standee": "standees/LZ-120.webp"
+        },
+        {
+          "id": "LZ-121",
+          "skin": "枫霰流火",
+          "default": false,
+          "avatar": "avatars/skins/LZ-121.webp",
+          "standee": "standees/LZ-121.webp"
+        }
+      ]
+    },
+    {
+      "character": "上杉越",
+      "skins": [
+        {
+          "id": "LZ-122",
+          "skin": "默誓聆音",
+          "default": true,
+          "avatar": "avatars/skins/LZ-122.webp",
+          "standee": "standees/LZ-122.webp"
+        },
+        {
+          "id": "LZ-123",
+          "skin": "影皇",
+          "default": false,
+          "avatar": "avatars/skins/LZ-123.webp",
+          "standee": "standees/LZ-123.webp"
+        },
+        {
+          "id": "LZ-124",
+          "skin": "黑日之影",
+          "default": false,
+          "avatar": "avatars/skins/LZ-124.webp",
+          "standee": "standees/LZ-124.webp"
+        }
+      ]
+    },
+    {
+      "character": "昂热",
+      "skins": [
+        {
+          "id": "LZ-125",
+          "skin": "风雨悼亡者",
+          "default": true,
+          "avatar": "avatars/skins/LZ-125.webp",
+          "standee": "standees/LZ-125.webp"
+        },
+        {
+          "id": "LZ-126",
+          "skin": "弑龙者",
+          "default": false,
+          "avatar": "avatars/skins/LZ-126.webp",
+          "standee": "standees/LZ-126.webp"
+        }
+      ]
+    },
+    {
+      "character": "芬格尔",
+      "skins": [
+        {
+          "id": "LZ-127",
+          "skin": "食戟饕餮",
+          "default": true,
+          "avatar": "avatars/skins/LZ-127.webp",
+          "standee": "standees/LZ-127.webp"
+        },
+        {
+          "id": "LZ-128",
+          "skin": "拂晓游侠",
+          "default": false,
+          "avatar": "avatars/skins/LZ-128.webp",
+          "standee": "standees/LZ-128.webp"
+        },
+        {
+          "id": "LZ-129",
+          "skin": "狗仔上线",
+          "default": false,
+          "avatar": "avatars/skins/LZ-129.webp",
+          "standee": "standees/LZ-129.webp"
+        }
+      ]
+    },
+    {
+      "character": "守夜人",
+      "skins": [
+        {
+          "id": "LZ-130",
+          "skin": "最高管理员",
+          "default": true,
+          "avatar": "avatars/skins/LZ-130.webp",
+          "standee": "standees/LZ-130.webp"
+        }
+      ]
+    },
+    {
+      "character": "帕西",
+      "skins": [
+        {
+          "id": "LZ-131",
+          "skin": "笼囚之鸟",
+          "default": true,
+          "avatar": "avatars/skins/LZ-131.webp",
+          "standee": "standees/LZ-131.webp"
+        },
+        {
+          "id": "LZ-132",
+          "skin": "旧梦故影",
+          "default": false,
+          "avatar": "avatars/skins/LZ-132.webp",
+          "standee": "standees/LZ-132.webp"
+        }
+      ]
+    },
+    {
+      "character": "古德里安",
+      "skins": [
+        {
+          "id": "LZ-133",
+          "skin": "标准立绘",
+          "default": true,
+          "avatar": "avatars/skins/LZ-133.webp",
+          "standee": "standees/LZ-133.webp"
+        }
+      ]
+    },
+    {
+      "character": "曼施坦因",
+      "skins": [
+        {
+          "id": "LZ-134",
+          "skin": "标准立绘",
+          "default": true,
+          "avatar": "avatars/skins/LZ-134.webp",
+          "standee": "standees/LZ-134.webp"
+        }
+      ]
+    },
+    {
+      "character": "施耐德",
+      "skins": [
+        {
+          "id": "LZ-135",
+          "skin": "标准立绘",
+          "default": true,
+          "avatar": "avatars/skins/LZ-135.webp",
+          "standee": "standees/LZ-135.webp"
+        }
+      ]
+    },
+    {
+      "character": "曼斯",
+      "skins": [
+        {
+          "id": "LZ-136",
+          "skin": "标准立绘",
+          "default": true,
+          "avatar": "avatars/skins/LZ-136.webp",
+          "standee": "standees/LZ-136.webp"
+        }
+      ]
+    },
+    {
+      "character": "富山雅史",
+      "skins": [
+        {
+          "id": "LZ-137",
+          "skin": "标准立绘",
+          "default": true,
+          "avatar": "avatars/skins/LZ-137.webp",
+          "standee": "standees/LZ-137.webp"
+        }
+      ]
+    },
+    {
+      "character": "叶胜",
+      "skins": [
+        {
+          "id": "LZ-138",
+          "skin": "标准立绘",
+          "default": true,
+          "avatar": "avatars/skins/LZ-138.webp",
+          "standee": "standees/LZ-138.webp"
+        }
+      ]
+    },
+    {
+      "character": "楚天骄",
+      "skins": [
+        {
+          "id": "LZ-139",
+          "skin": "无间行者",
+          "default": true,
+          "avatar": "avatars/skins/LZ-139.webp",
+          "standee": "standees/LZ-139.webp"
+        },
+        {
+          "id": "LZ-140",
+          "skin": "御神裁官",
+          "default": false,
+          "avatar": "avatars/skins/LZ-140.webp",
+          "standee": "standees/LZ-140.webp"
+        },
+        {
+          "id": "LZ-141",
+          "skin": "解构协议",
+          "default": false,
+          "avatar": "avatars/skins/LZ-141.webp",
+          "standee": "standees/LZ-141.webp"
+        }
+      ]
+    },
+    {
+      "character": "赫尔佐格",
+      "skins": [
+        {
+          "id": "LZ-142",
+          "skin": "幕后之人",
+          "default": true,
+          "avatar": "avatars/skins/LZ-142.webp",
+          "standee": "standees/LZ-142.webp"
+        }
+      ]
+    },
+    {
+      "character": "路鸣泽",
+      "skins": [
+        {
+          "id": "LZ-143",
+          "skin": "王之权座",
+          "default": true,
+          "avatar": "avatars/skins/LZ-143.webp",
+          "standee": "standees/LZ-143.webp"
+        },
+        {
+          "id": "LZ-144",
+          "skin": "以西结书",
+          "default": false,
+          "avatar": "avatars/skins/LZ-144.webp",
+          "standee": "standees/LZ-144.webp"
+        },
+        {
+          "id": "LZ-145",
+          "skin": "创世记",
+          "default": false,
+          "avatar": "avatars/skins/LZ-145.webp",
+          "standee": "standees/LZ-145.webp"
+        },
+        {
+          "id": "LZ-146",
+          "skin": "愚戏之冕",
+          "default": false,
+          "avatar": "avatars/skins/LZ-146.webp",
+          "standee": "standees/LZ-146.webp"
+        },
+        {
+          "id": "LZ-147",
+          "skin": "愚戏天使",
+          "default": false,
+          "avatar": "avatars/skins/LZ-147.webp",
+          "standee": "standees/LZ-147.webp"
+        },
+        {
+          "id": "LZ-148",
+          "skin": "极昼启明",
+          "default": false,
+          "avatar": "avatars/skins/LZ-148.webp",
+          "standee": "standees/LZ-148.webp"
+        },
+        {
+          "id": "LZ-149",
+          "skin": "灵筵仙厨",
+          "default": false,
+          "avatar": "avatars/skins/LZ-149.webp",
+          "standee": "standees/LZ-149.webp"
+        },
+        {
+          "id": "LZ-150",
+          "skin": "行政总厨",
+          "default": false,
+          "avatar": "avatars/skins/LZ-150.webp",
+          "standee": "standees/LZ-150.webp"
+        }
+      ]
+    },
+    {
+      "character": "诺顿",
+      "skins": [
+        {
+          "id": "LZ-151",
+          "skin": "澜渊祭火",
+          "default": true,
+          "avatar": "avatars/skins/LZ-151.webp",
+          "standee": "standees/LZ-151.webp"
+        },
+        {
+          "id": "LZ-152",
+          "skin": "上玉山",
+          "default": false,
+          "avatar": "avatars/skins/LZ-152.webp",
+          "standee": "standees/LZ-152.webp"
+        },
+        {
+          "id": "LZ-153",
+          "skin": "九铸龙章",
+          "default": false,
+          "avatar": "avatars/skins/LZ-153.webp",
+          "standee": "standees/LZ-153.webp"
+        }
+      ]
+    },
+    {
+      "character": "康斯坦丁",
+      "skins": [
+        {
+          "id": "LZ-154",
+          "skin": "春山一梦",
+          "default": true,
+          "avatar": "avatars/skins/LZ-154.webp",
+          "standee": "standees/LZ-154.webp"
+        },
+        {
+          "id": "LZ-155",
+          "skin": "所罗门易砂",
+          "default": false,
+          "avatar": "avatars/skins/LZ-155.webp",
+          "standee": "standees/LZ-155.webp"
+        },
+        {
+          "id": "LZ-156",
+          "skin": "揽明月",
+          "default": false,
+          "avatar": "avatars/skins/LZ-156.webp",
+          "standee": "standees/LZ-156.webp"
+        },
+        {
+          "id": "LZ-157",
+          "skin": "澄风秋日",
+          "default": false,
+          "avatar": "avatars/skins/LZ-157.webp",
+          "standee": "standees/LZ-157.webp"
+        }
+      ]
+    },
+    {
+      "character": "芬里厄",
+      "skins": [
+        {
+          "id": "LZ-158",
+          "skin": "撼地者",
+          "default": true,
+          "avatar": "avatars/skins/LZ-158.webp",
+          "standee": "standees/LZ-158.webp"
+        },
+        {
+          "id": "LZ-159",
+          "skin": "千佛守御",
+          "default": false,
+          "avatar": "avatars/skins/LZ-159.webp",
+          "standee": "standees/LZ-159.webp"
+        },
+        {
+          "id": "LZ-160",
+          "skin": "开山宗师",
+          "default": false,
+          "avatar": "avatars/skins/LZ-160.webp",
+          "standee": "standees/LZ-160.webp"
+        }
+      ]
+    },
+    {
+      "character": "塞尔玛",
+      "skins": [
+        {
+          "id": "LZ-161",
+          "skin": "标准立绘",
+          "default": true,
+          "avatar": "avatars/skins/LZ-161.webp",
+          "standee": "standees/LZ-161.webp"
+        }
+      ]
+    },
+    {
+      "character": "万博倩",
+      "skins": [
+        {
+          "id": "LZ-162",
+          "skin": "标准立绘",
+          "default": true,
+          "avatar": "avatars/skins/LZ-162.webp",
+          "standee": "standees/LZ-162.webp"
+        }
+      ]
+    },
+    {
+      "character": "奇兰",
+      "skins": [
+        {
+          "id": "LZ-163",
+          "skin": "标准立绘",
+          "default": true,
+          "avatar": "avatars/skins/LZ-163.webp",
+          "standee": "standees/LZ-163.webp"
+        }
+      ]
+    },
+    {
+      "character": "雷蒙德",
+      "skins": [
+        {
+          "id": "LZ-164",
+          "skin": "标准立绘",
+          "default": true,
+          "avatar": "avatars/skins/LZ-164.webp",
+          "standee": "standees/LZ-164.webp"
+        }
+      ]
+    },
+    {
+      "character": "高幂",
+      "skins": [
+        {
+          "id": "LZ-165",
+          "skin": "标准立绘",
+          "default": true,
+          "avatar": "avatars/skins/LZ-165.webp",
+          "standee": "standees/LZ-165.webp"
+        }
+      ]
+    },
+    {
+      "character": "卡塞尔主角",
+      "skins": [
+        {
+          "id": "LZ-166",
+          "skin": "女主攻",
+          "default": true,
+          "avatar": "avatars/skins/LZ-166.webp",
+          "standee": "standees/LZ-166.webp"
+        },
+        {
+          "id": "LZ-167",
+          "skin": "女主防",
+          "default": false,
+          "avatar": "avatars/skins/LZ-167.webp",
+          "standee": "standees/LZ-167.webp"
+        },
+        {
+          "id": "LZ-168",
+          "skin": "女辅助",
+          "default": false,
+          "avatar": "avatars/skins/LZ-168.webp",
+          "standee": "standees/LZ-168.webp"
+        },
+        {
+          "id": "LZ-169",
+          "skin": "男主攻",
+          "default": false,
+          "avatar": "avatars/skins/LZ-169.webp",
+          "standee": "standees/LZ-169.webp"
+        },
+        {
+          "id": "LZ-170",
+          "skin": "男主辅",
+          "default": false,
+          "avatar": "avatars/skins/LZ-170.webp",
+          "standee": "standees/LZ-170.webp"
+        },
+        {
+          "id": "LZ-171",
+          "skin": "男主防",
+          "default": false,
+          "avatar": "avatars/skins/LZ-171.webp",
+          "standee": "standees/LZ-171.webp"
+        }
+      ]
+    }
+  ]
+}
