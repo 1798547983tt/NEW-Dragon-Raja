@@ -174,9 +174,3 @@
 | `LZ-163` | 奇兰 | 标准立绘 | `avatars/skins/LZ-163.webp` | `standees/LZ-163.webp` |
 | `LZ-164` | 雷蒙德 | 标准立绘 | `avatars/skins/LZ-164.webp` | `standees/LZ-164.webp` |
 | `LZ-165` | 高幂 | 标准立绘 | `avatars/skins/LZ-165.webp` | `standees/LZ-165.webp` |
-| `LZ-166` | 卡塞尔主角 | 女主攻 | `avatars/skins/LZ-166.webp` | `standees/LZ-166.webp` |
-| `LZ-167` | 卡塞尔主角 | 女主防 | `avatars/skins/LZ-167.webp` | `standees/LZ-167.webp` |
-| `LZ-168` | 卡塞尔主角 | 女辅助 | `avatars/skins/LZ-168.webp` | `standees/LZ-168.webp` |
-| `LZ-169` | 卡塞尔主角 | 男主攻 | `avatars/skins/LZ-169.webp` | `standees/LZ-169.webp` |
-| `LZ-170` | 卡塞尔主角 | 男主辅 | `avatars/skins/LZ-170.webp` | `standees/LZ-170.webp` |
-| `LZ-171` | 卡塞尔主角 | 男主防 | `avatars/skins/LZ-171.webp` | `standees/LZ-171.webp` |

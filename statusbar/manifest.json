@@ -1507,53 +1507,6 @@
           "standee": "standees/LZ-165.webp"
         }
       ]
-    },
-    {
-      "character": "卡塞尔主角",
-      "skins": [
-        {
-          "id": "LZ-166",
-          "skin": "女主攻",
-          "default": true,
-          "avatar": "avatars/skins/LZ-166.webp",
-          "standee": "standees/LZ-166.webp"
-        },
-        {
-          "id": "LZ-167",
-          "skin": "女主防",
-          "default": false,
-          "avatar": "avatars/skins/LZ-167.webp",
-          "standee": "standees/LZ-167.webp"
-        },
-        {
-          "id": "LZ-168",
-          "skin": "女辅助",
-          "default": false,
-          "avatar": "avatars/skins/LZ-168.webp",
-          "standee": "standees/LZ-168.webp"
-        },
-        {
-          "id": "LZ-169",
-          "skin": "男主攻",
-          "default": false,
-          "avatar": "avatars/skins/LZ-169.webp",
-          "standee": "standees/LZ-169.webp"
-        },
-        {
-          "id": "LZ-170",
-          "skin": "男主辅",
-          "default": false,
-          "avatar": "avatars/skins/LZ-170.webp",
-          "standee": "standees/LZ-170.webp"
-        },
-        {
-          "id": "LZ-171",
-          "skin": "男主防",
-          "default": false,
-          "avatar": "avatars/skins/LZ-171.webp",
-          "standee": "standees/LZ-171.webp"
-        }
-      ]
     }
   ]
 }
